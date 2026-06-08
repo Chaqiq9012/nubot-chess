@@ -1,0 +1,34 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(timeout 15 npm run dev)",
+      "Bash(mkdir -p public/stockfish)",
+      "Bash(cp node_modules/stockfish/src/stockfish-nnue-16-single.js public/stockfish/stockfish.js)",
+      "Bash(cp node_modules/stockfish/src/stockfish-nnue-16-single.wasm public/stockfish/stockfish.wasm)",
+      "Bash(cp node_modules/stockfish/src/nn-5af11540bbfe.nnue public/stockfish/)",
+      "Bash(npm run *)",
+      "Read(//tmp/**)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://localhost:5173/)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://localhost:5173/stockfish/stockfish.js)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://localhost:5173/stockfish/stockfish.wasm)",
+      "Bash(curl -s http://localhost:5173/src/main.jsx)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://localhost:5173/src/pages/Game.jsx)",
+      "Bash(curl -s -o /dev/null -w \"Game.jsx: %{http_code}\\\\n\" http://localhost:5173/src/pages/Game.jsx)",
+      "Bash(curl -s -o /dev/null -w \"PostGame.jsx: %{http_code}\\\\n\" http://localhost:5173/src/pages/PostGame.jsx)",
+      "Bash(curl -s -o /dev/null -w \"Home.jsx: %{http_code}\\\\n\" http://localhost:5173/src/pages/Home.jsx)",
+      "Bash(curl -s -o /dev/null -w \"wasm: %{http_code} \\(%{size_download} bytes\\)\\\\n\" http://localhost:5173/stockfish/stockfish-nnue-16-single.wasm)",
+      "Bash(curl -s -o /dev/null -w \"Board.jsx: %{http_code}\\\\n\" http://localhost:5173/src/components/Board.jsx)",
+      "Bash(curl -s -o /dev/null -w \"useChessGame: %{http_code}\\\\n\" http://localhost:5173/src/hooks/useChessGame.js)",
+      "Bash(curl -s -o /dev/null -w \"useAccuracy: %{http_code}\\\\n\" http://localhost:5173/src/hooks/useAccuracy.js)",
+      "Bash(curl -s -o /dev/null -w \"Game: %{http_code}\\\\nAccuracy: %{http_code}\\\\n\" http://localhost:5173/src/pages/Game.jsx http://localhost:5173/src/utils/accuracyCalc.js)",
+      "Bash(curl -s -o /dev/null -w \"moveLabels: %{http_code}\\\\n\" http://localhost:5173/src/utils/moveLabels.js)",
+      "Bash(curl -s -o /dev/null -w \"imperfectionLayer: %{http_code}\\\\n\" http://localhost:5173/src/utils/imperfectionLayer.js)",
+      "Bash(curl -s -o /dev/null -w \"status: %{http_code}\\\\n\" http://localhost:5173/)",
+      "Bash(gh auth *)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git -c user.email=chaqiqabdo85@gmail.com -c user.name=Chaqiq9012 commit -m \"Initial commit: NuBot chess website\")"
+    ]
+  }
+}
